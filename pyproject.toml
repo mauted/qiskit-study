@@ -1,0 +1,13 @@
+[project]
+name = "qiskit-study"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "jupyterlab>=4.6.6",
+    "qiskit-aer>=0.18.4",
+    "qiskit-ibm-runtime>=0.52.1",
+    "qiskit-qasm3-import>=0.6.0",
+    "qiskit[visualization]>=2.6.2",
+]
